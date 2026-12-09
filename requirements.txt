@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scipy>=1.11
+scikit-learn>=1.4
+jupyter
+pytrends>=4.9   # only needed to download the data again (download_data.py)

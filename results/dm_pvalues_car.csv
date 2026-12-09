@@ -1,0 +1,5 @@
+,Model 0,Model 1,Model 2,Random Forest
+Model 0,,0.0143,0.1803,0.9779
+Model 1,0.9857,,0.627,0.9962
+Model 2,0.8197,0.373,,0.9931
+Random Forest,0.0221,0.0038,0.0069,

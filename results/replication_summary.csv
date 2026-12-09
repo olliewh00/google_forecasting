@@ -1,0 +1,4 @@
+,our MAE (%),paper MAE (%),our improvement vs Model 0 (%),paper improvement vs Model 0 (%),our R2,paper R2
+Model 0,7.7549,7.02,0.0,0.0,0.6147,0.6206
+Model 1,5.7212,5.96,26.2243,15.0997,0.7371,0.7852
+Model 2,5.9286,5.73,23.5498,18.3761,0.739,0.7696
